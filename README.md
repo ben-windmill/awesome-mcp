@@ -205,6 +205,7 @@ Table of Contents:
 - [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) (120098 Python) - Agent Reach gives AI agents the ability to access and interact with the entire internet, including popular platforms like Twitter, Reddit, YouTube, GitHub, and Bilibili, without API fees, enhancing...
 - [pipeboard-co/meta-ads-mcp](https://github.com/pipeboard-co/meta-ads-mcp) (1412 Python) - Meta Ads MCP is an MCP server that enables AI models to access, analyze, and manage advertising campaigns on Meta platforms like Facebook and Instagram through a standardized interface.
 - [SaseQ/discord-mcp](https://github.com/SaseQ/discord-mcp) (650 Java) - Java MCP server for the Discord API built on JDA and Spring Boot, letting MCP clients manage channels, send messages and read server information through a Discord bot.
+- [traxy-ai/traxy-plugin](https://github.com/traxy-ai/traxy-plugin) - AI GTM engine MCP server (`https://api.traxy.ai/api/v1/mcp`) for B2B teams to find ICP leads and run LinkedIn and email outbound with user approval.
 - [yikart/AiToEarn](https://github.com/yikart/AiToEarn) (29296 TypeScript) - Content creation, publishing, engagement and monetization platform for creators across 14+ social platforms, exposing its publish and engagement actions to AI assistants through a hosted MCP server.
 
 ### Security & Reverse Engineering
